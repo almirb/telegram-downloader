@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+.env
+sessions/
+*.session
+*.session-journal
+
+downloads/
+
+# local tooling
+.serena/
+.vscode/
+.idea/
